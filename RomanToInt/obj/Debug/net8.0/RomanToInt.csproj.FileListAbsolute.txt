@@ -1,0 +1,14 @@
+/home/max/RiderProjects/RomanToInt/RomanToInt/bin/Debug/net8.0/RomanToInt
+/home/max/RiderProjects/RomanToInt/RomanToInt/bin/Debug/net8.0/RomanToInt.deps.json
+/home/max/RiderProjects/RomanToInt/RomanToInt/bin/Debug/net8.0/RomanToInt.runtimeconfig.json
+/home/max/RiderProjects/RomanToInt/RomanToInt/bin/Debug/net8.0/RomanToInt.dll
+/home/max/RiderProjects/RomanToInt/RomanToInt/bin/Debug/net8.0/RomanToInt.pdb
+/home/max/RiderProjects/RomanToInt/RomanToInt/obj/Debug/net8.0/RomanToInt.GeneratedMSBuildEditorConfig.editorconfig
+/home/max/RiderProjects/RomanToInt/RomanToInt/obj/Debug/net8.0/RomanToInt.AssemblyInfoInputs.cache
+/home/max/RiderProjects/RomanToInt/RomanToInt/obj/Debug/net8.0/RomanToInt.AssemblyInfo.cs
+/home/max/RiderProjects/RomanToInt/RomanToInt/obj/Debug/net8.0/RomanToInt.csproj.CoreCompileInputs.cache
+/home/max/RiderProjects/RomanToInt/RomanToInt/obj/Debug/net8.0/RomanToInt.dll
+/home/max/RiderProjects/RomanToInt/RomanToInt/obj/Debug/net8.0/refint/RomanToInt.dll
+/home/max/RiderProjects/RomanToInt/RomanToInt/obj/Debug/net8.0/RomanToInt.pdb
+/home/max/RiderProjects/RomanToInt/RomanToInt/obj/Debug/net8.0/RomanToInt.genruntimeconfig.cache
+/home/max/RiderProjects/RomanToInt/RomanToInt/obj/Debug/net8.0/ref/RomanToInt.dll
